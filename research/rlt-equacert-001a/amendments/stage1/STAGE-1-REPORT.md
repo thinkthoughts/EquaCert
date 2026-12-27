@@ -34,6 +34,7 @@ All eleven behaved as registered. N09 is the instructive one: with every word re
 4. The comparison program was committed before its first run but pushed after it. The transcriptions were pushed before.
 5. A second OxiLean attempt with a larger budget hit its 575 s limit.
 6. The OxiLean executable digest differs from earlier RLT records for the same source.
+7. Commit `8f890e4` edited the sealed plan file to update its status. The seal checker caught it in a fresh clone, and the next commit restored the registered bytes. Current status lives in this report.
 
 No defect in EquaCert was found in this scope.
 
