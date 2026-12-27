@@ -1,0 +1,58 @@
+{
+ "control": "X01",
+ "kind": "developer result",
+ "date": "2026-12-27",
+ "runner_commit": "8e29e3e619f70d0a3393a402711cd51241153a40",
+ "export_sha256": "c6992ae2fbf2a00e3ba0e571d36eda225aa691dca22afd32f1894c2b6e02684a",
+ "export_bytes": 50606218,
+ "full": "be4203be86c71c8ac382a0a7eb927d55cf78483ebefa12097a6d5ccac786ea82",
+ "core": "79b9aafa7926c445114cd12abb7d37d3e4dce73c5cebf48ee6fe5b4fc723061e",
+ "native_records": 10809,
+ "counts": {
+  "axiom": 3,
+  "ctors inside inductive records": 470,
+  "def": 4164,
+  "inductive": 332,
+  "opaque": 2,
+  "quot": 4,
+  "recs inside inductive records": 334,
+  "thm": 6304,
+  "types inside inductive records": 332
+ },
+ "nanoda_seconds": 137,
+ "outcomes": {
+  "E1": {
+   "outcome": "PASS",
+   "detail": "every base evidence file unchanged"
+  },
+  "I1": {
+   "outcome": "PASS",
+   "detail": "11613 reported, 11613 in the export: {'axiom': 3, 'ctor': 470, 'def': 4164, 'inductive': 332, 'opaque': 2, 'quot': 4, 'recursor': 334, 'thm': 6304}"
+  },
+  "I2": {
+   "outcome": "PASS",
+   "detail": "10320 base records found with equal content"
+  },
+  "I3": {
+   "outcome": "PASS",
+   "detail": "11111 base + 502 added = 11613; added {'ctor': 8, 'def': 153, 'inductive': 5, 'recursor': 5, 'thm': 331}"
+  },
+  "I4": {
+   "outcome": "PASS",
+   "detail": "nine targets verified"
+  },
+  "I5": {
+   "outcome": "PASS",
+   "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext']"
+  },
+  "I6": {
+   "outcome": "NOT_RUN",
+   "detail": "no developer inventory yet; this run supplies it"
+  },
+  "X01": {
+   "outcome": "PASS",
+   "detail": "11613 of 11613 declarations verified"
+  }
+ },
+ "base": "stand-in built from the sealed Stage 1 export and logs"
+}
