@@ -1,0 +1,5 @@
+import QCert.Alt16RevCir.MainTheorem
+open QCert QCert.Alt16RevCir QCert.Alt16RevCir.CircuitProp
+theorem RLT.wrong {w v : QCert.Circuit Gate 4} :
+    (∀ x : Bits 4, sem w x = sem v x) → conGen (QCert.Lift (PropRel TRel) 4) w v :=
+  MainTheorem.complete

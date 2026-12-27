@@ -1,0 +1,31 @@
+import QCert.Alt16RevCir.MainTheorem
+/-! L03: the scoped statements written out by us, closed by the upstream terms. -/
+open QCert QCert.Alt16RevCir QCert.Alt16RevCir.CircuitProp
+set_option pp.fullNames true
+
+theorem RLT.sound {n : ℕ} {w v : QCert.Circuit Gate n} :
+    conGen (QCert.Lift (PropRel TRel) n) w v → ∀ x : Bits n, sem w x = sem v x :=
+  MainTheorem.soundR
+theorem RLT.complete₄ {w v : QCert.Circuit Gate 4} :
+    (∀ x : Bits 4, sem w x = sem v x) → conGen (QCert.Lift (PropRel TRel) 4) w v :=
+  MainTheorem.completeR
+theorem RLT.complete₁ {w v : QCert.Circuit Gate 1} :
+    (∀ x : Bits 1, sem w x = sem v x) → conGen (QCert.Lift (PropRel TRel) 1) w v :=
+  MainTheorem.complete₁
+theorem RLT.complete₂ {w v : QCert.Circuit Gate 2} :
+    (∀ x : Bits 2, sem w x = sem v x) → conGen (QCert.Lift (PropRel TRel) 2) w v :=
+  MainTheorem.complete₂
+theorem RLT.complete₃ {w v : QCert.Circuit Gate 3} :
+    (∀ x : Bits 3, sem w x = sem v x) → conGen (QCert.Lift (PropRel TRel) 3) w v :=
+  MainTheorem.complete₃
+theorem RLT.presentation : QCert.IsPresentationOf (QCert.Lift (PropRel TRel) 4) MainTheorem.permA :=
+  MainTheorem.presentationR
+#check @RLT.complete₄
+#check @RLT.sound
+#print TRel
+#print axioms MainTheorem.soundR
+#print axioms MainTheorem.completeR
+#print axioms MainTheorem.presentationR
+#print axioms MainTheorem.complete₁
+#print axioms MainTheorem.complete₂
+#print axioms MainTheorem.complete₃

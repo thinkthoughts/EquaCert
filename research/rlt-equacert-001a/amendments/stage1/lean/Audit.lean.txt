@@ -1,0 +1,70 @@
+import Lean
+/-! L05, L06: our own traversal. usage: lean --run Audit.lean MODULE NAME...
+Follows types, values, constructors, recursors, opaque values, and the constants a kernel uses
+for number and string literals. Axiom statements are compared with those in a bare `Init`. -/
+open Lean
+
+partial def exprConsts (e : Expr) (s : NameSet × Nat × Nat) : NameSet × Nat × Nat :=
+  (go e |>.run ({}, s)).run.2.2
+where
+  go (e : Expr) : StateM (Std.HashSet Expr × (NameSet × Nat × Nat)) Unit := do
+    if (← get).1.contains e then return
+    modify fun (h, t) => (h.insert e, t)
+    match e with
+    | .const n _ => modify fun (h, a, b, c) => (h, a.insert n, b, c)
+    | .app f a => go f; go a
+    | .lam _ t b _ | .forallE _ t b _ => go t; go b
+    | .letE _ t v b _ => go t; go v; go b
+    | .mdata _ b => go b
+    | .proj n _ b => modify (fun (h, a, b, c) => (h, a.insert n, b, c)); go b
+    | .lit (.natVal _) => modify fun (h, a, b, c) =>
+        (h, ((a.insert ``Nat).insert ``Nat.zero).insert ``Nat.succ, b + 1, c)
+    | .lit (.strVal _) => modify fun (h, a, b, c) =>
+        (h, [``String, ``String.ofList, ``Char, ``Char.ofNat, ``List.nil, ``List.cons].foldl .insert a, b, c + 1)
+    | _ => pure ()
+
+def next (c : ConstantInfo) : List Expr × List Name :=
+  let extra := match c with
+    | .inductInfo i => i.ctors ++ i.all
+    | .ctorInfo i => [i.induct]
+    | .recInfo r => r.all
+    | _ => []
+  let rules := match c with | .recInfo r => r.rules.map (·.rhs) | _ => []
+  (c.type :: (c.value? (allowOpaque := true)).toList ++ rules, extra)
+
+unsafe def main (args : List String) : IO UInt32 := do
+  initSearchPath (← findSysroot)
+  let some m := args.head? | return 2
+  let env ← importModules #[{ module := m.toName }] {}
+  let bare ← importModules #[{ module := `Init }] {}
+  let mut code := 0
+  for a in args.tail do
+    let root := a.toName
+    let mut seen : NameSet := {}
+    let mut todo := [root]
+    let mut ax : Array Name := #[]
+    let mut lits := (0, 0)
+    let mut missing := 0
+    while !todo.isEmpty do
+      let n := todo.head!; todo := todo.tail!
+      if seen.contains n then continue
+      seen := seen.insert n
+      match env.find? n with
+      | none => missing := missing + 1; IO.println s!"MISSING {n}"
+      | some c =>
+        if c matches .axiomInfo _ then ax := ax.push n
+        let (es, ns) := next c
+        let mut st : NameSet × Nat × Nat := ({}, 0, 0)
+        for e in es do st := exprConsts e st
+        lits := (lits.1 + st.2.1, lits.2 + st.2.2)
+        todo := st.1.toList ++ ns ++ todo
+    IO.println s!"{root}: {seen.size} constants, {lits.1} number and {lits.2} string literals, {missing} missing"
+    for x in ax.qsort (·.toString < ·.toString) do
+      let same := match env.find? x, bare.find? x with
+        | some p, some q => p.type == q.type && p.levelParams == q.levelParams && q matches .axiomInfo _
+        | _, _ => false
+      let std := [``propext, ``Classical.choice, ``Quot.sound].contains x
+      IO.println s!"  axiom {x}: statement as in Init {same}, permitted {std && same}"
+      unless std && same do code := 1
+    if missing > 0 then code := 1
+  return code
