@@ -24,7 +24,7 @@ In words: pinned Agda and Lean both accept that the seven rules, with the wire l
 
 ## Planted faults
 
-All ten behaved as registered. N09 is the instructive one: with every word reversed, all rules remain true, and only the word comparison notices, at r2, r4 and r7. Semantic testing alone would have missed it.
+All eleven behaved as registered. N09 is the instructive one: with every word reversed, all rules remain true, and only the word comparison notices, at r2, r4 and r7. Semantic testing alone would have missed it.
 
 ## Deviations and defects, all ours
 
