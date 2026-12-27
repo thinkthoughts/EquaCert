@@ -1,0 +1,5 @@
+Checking Examples.Groups.Alt16-RevCir.MainTheorem (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/MainTheorem.agda).
+ Checking Presentation.Base (/home/claude/run/n14agda/Agda/Presentation/Base.agda).
+  Checking Word.Base (/home/claude/run/n14agda/Agda/Word/Base.agda).
+   Checking Notations (/home/claude/run/n14agda/Agda/Notations.agda).
+time-limit exit 124

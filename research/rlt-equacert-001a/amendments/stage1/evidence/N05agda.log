@@ -1,0 +1,6 @@
+Checking N05Probe (/home/claude/run/agda-probe/N05Probe.agda).
+/home/claude/run/agda-probe/N05Probe.agda:30.11-74: error: [SafeFlagPostulate]
+Cannot postulate complete₄ with safe flag
+when scope checking the declaration
+  complete₄ : {w v : Word (C.Gen 4)} → Same 4 w v → Derives 4 w v
+N05 exit 42 11s

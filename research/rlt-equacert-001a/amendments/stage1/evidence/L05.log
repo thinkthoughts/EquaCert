@@ -1,0 +1,28 @@
+QCert.Alt16RevCir.MainTheorem.soundR: 1427 constants, 852 number and 66 string literals, 0 missing
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+QCert.Alt16RevCir.MainTheorem.completeR: 10864 constants, 43833 number and 496 string literals, 0 missing
+  axiom Classical.choice: statement as in Init true, permitted true
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+QCert.Alt16RevCir.MainTheorem.presentationR: 10958 constants, 44111 number and 496 string literals, 0 missing
+  axiom Classical.choice: statement as in Init true, permitted true
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+QCert.Alt16RevCir.MainTheorem.complete₁: 3093 constants, 2475 number and 224 string literals, 0 missing
+  axiom Classical.choice: statement as in Init true, permitted true
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+QCert.Alt16RevCir.MainTheorem.complete₂: 3584 constants, 3203 number and 224 string literals, 0 missing
+  axiom Classical.choice: statement as in Init true, permitted true
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+QCert.Alt16RevCir.MainTheorem.complete₃: 4380 constants, 7664 number and 224 string literals, 0 missing
+  axiom Classical.choice: statement as in Init true, permitted true
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+exit 0
+
+real	0m14.724s
+user	0m11.456s
+sys	0m2.668s

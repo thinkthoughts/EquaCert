@@ -1,0 +1,162 @@
+{
+ "study": "RLT-EQUACERT-001A",
+ "stage": 1,
+ "date": "2026-12-27",
+ "kind": "developer result",
+ "subject": "8636c25b2385105b7d54b54c5a6dae5416beee7f",
+ "outcomes": {
+  "P01": {
+   "outcome": "PASS",
+   "detail": "fresh clone; commit, tree and objects as pinned"
+  },
+  "P02": {
+   "outcome": "PASS",
+   "detail": "archive digest and 4,845-entry manifest held, checked in Phase 0"
+  },
+  "P03": {
+   "outcome": "PASS",
+   "detail": "agda-stdlib, EucDomain and all Lake packages at their pins"
+  },
+  "P04": {
+   "outcome": "PASS",
+   "detail": "no interface or .olean file for project code, agda-stdlib or EucDomain at the start"
+  },
+  "P05": {
+   "outcome": "PASS",
+   "detail": "subject clone unmodified; fork main unchanged"
+  },
+  "A01": {
+   "outcome": "PASS",
+   "detail": "exit 0, 289 modules, 185 s, --safe forced"
+  },
+  "A03": {
+   "outcome": "PASS",
+   "detail": "all six statements restated and accepted"
+  },
+  "A05": {
+   "outcome": "PASS",
+   "detail": "--safe in all 289 files; no weakening option in project code"
+  },
+  "A06": {
+   "outcome": "PASS",
+   "detail": "no postulate in project code or stdlib; two in Agda's own Char and String modules; EucDomain unused here"
+  },
+  "L01": {
+   "outcome": "PASS",
+   "detail": "1,378 jobs, final exit 0, in four parts after two time limits and one environment restart"
+  },
+  "L03": {
+   "outcome": "PASS",
+   "detail": "all six statements restated and accepted"
+  },
+  "L04": {
+   "outcome": "PASS",
+   "detail": "subset of propext, Classical.choice, Quot.sound"
+  },
+  "L05": {
+   "outcome": "PASS",
+   "detail": "own traversal finds the same axioms; 10,864 constants for completeR, none missing"
+  },
+  "L06": {
+   "outcome": "PASS",
+   "detail": "axiom statements equal those of the pinned Init"
+  },
+  "L07": {
+   "outcome": "PASS",
+   "detail": "57 of 57 project modules accepted, one process each"
+  },
+  "L08": {
+   "outcome": "PASS",
+   "detail": "Nanoda: 11,111 of 11,111 declarations verified, completeR and soundR included, 141 s"
+  },
+  "L08b": {
+   "outcome": "UNSUPPORTED",
+   "detail": "OxiLean: 10,306 verified, 0 rejected, 14 unsupported; one lemma exceeds the work budget and 13 depend on it, completeR included; soundR verified. A second try with a larger budget hit a 575 s limit"
+  },
+  "S01": {
+   "outcome": "PASS",
+   "detail": "25 placements equal"
+  },
+  "S02": {
+   "outcome": "PASS",
+   "detail": "14 of 14 sides identical"
+  },
+  "S03": {
+   "outcome": "PASS",
+   "detail": "5 of 5 laws identical"
+  },
+  "S04": {
+   "outcome": "PASS",
+   "detail": "instance sets equal at widths 1 to 4: 1, 6, 19, 42"
+  },
+  "S05": {
+   "outcome": "PASS",
+   "detail": "constructors correspond; formal bridge NOT_ESTABLISHED"
+  },
+  "S06": {
+   "outcome": "PASS",
+   "detail": "40,000 random circuits, 0 differences"
+  },
+  "S07": {
+   "outcome": "PASS",
+   "detail": "same widths, hypotheses and direction; Lean states the presentation in the opposite group, as documented"
+  },
+  "S08": {
+   "outcome": "NOT_RUN",
+   "detail": "needs a named human reader"
+  },
+  "S09": {
+   "outcome": "PASS",
+   "detail": "rules and laws hold; orders 2, 24, 40320, 10461394944000"
+  },
+  "S10": {
+   "outcome": "PASS",
+   "detail": "Ex is a generator; involution and naturality are assumed"
+  },
+  "N01": {
+   "outcome": "PASS",
+   "detail": "build fails in Theory: decide proves the altered r7 false"
+  },
+  "N02": {
+   "outcome": "PASS",
+   "detail": "check fails in Theory.agda at the altered r7"
+  },
+  "N03": {
+   "outcome": "PASS",
+   "detail": "builds with a warning; both audits report sorryAx"
+  },
+  "N04": {
+   "outcome": "PASS",
+   "detail": "listed as QCert.propext and refused by statement"
+  },
+  "N05": {
+   "outcome": "PASS",
+   "detail": "rejected: SafeFlagPostulate"
+  },
+  "N06": {
+   "outcome": "PASS",
+   "detail": "rejected: UnsolvedInteractionMetas"
+  },
+  "N07": {
+   "outcome": "PASS",
+   "detail": "type mismatch in both systems"
+  },
+  "N08": {
+   "outcome": "PASS",
+   "detail": "S01 reports 6 differences, S06 2,719 of 4,000"
+  },
+  "N09": {
+   "outcome": "PASS",
+   "detail": "flags exactly r2, r4, r7; reversed rules stay sound"
+  },
+  "N13": {
+   "outcome": "PASS",
+   "detail": "time and memory limits give distinct exit codes, recorded BLOCKED"
+  },
+  "N14": {
+   "outcome": "PASS",
+   "detail": "both proofs stop without r7; no evidence about independence"
+  }
+ },
+ "stage2_controls": "NOT_RUN, not approved"
+}

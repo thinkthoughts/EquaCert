@@ -1,0 +1,8 @@
+RLT.unfinished: 1039 constants, 567 number and 61 string literals, 0 missing
+  axiom Quot.sound: statement as in Init true, permitted true
+  axiom propext: statement as in Init true, permitted true
+  axiom sorryAx: statement as in Init true, permitted false
+exit 1
+QCert.lookAlike: 14 constants, 6 number and 0 string literals, 0 missing
+  axiom QCert.propext: statement as in Init false, permitted false
+exit 1

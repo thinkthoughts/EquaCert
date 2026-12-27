@@ -1,0 +1,5 @@
+Checking Examples.Groups.Alt16-RevCir.MainTheorem (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/MainTheorem.agda).
+agda: Heap exhausted;
+agda: Current maximum heap size is 62914560 bytes (60 MB).
+agda: Use `+RTS -M<size>' to increase it.
+memory-limit exit 251

@@ -1,0 +1,125 @@
+{
+ "S01": {
+  "outcome": "PASS",
+  "detail": {
+   "placements": 25,
+   "differences": []
+  }
+ },
+ "S02": {
+  "outcome": "PASS",
+  "detail": {
+   "sides": 14,
+   "different": []
+  }
+ },
+ "S03": {
+  "outcome": "PASS",
+  "detail": {
+   "laws": [
+    "inv",
+    "nat CCX",
+    "nat CX",
+    "nat Ex",
+    "nat X"
+   ],
+   "different": []
+  }
+ },
+ "S04": {
+  "outcome": "PASS",
+  "detail": {
+   "instances_agda_lean": {
+    "1": [
+     1,
+     1
+    ],
+    "2": [
+     6,
+     6
+    ],
+    "3": [
+     19,
+     19
+    ],
+    "4": [
+     42,
+     42
+    ]
+   },
+   "one_sided": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0
+   }
+  }
+ },
+ "S05": {
+  "outcome": "PASS",
+  "detail": {
+   "agda_constructors": [
+    "refl",
+    "sym",
+    "trans",
+    "cong",
+    "assoc",
+    "left-unit",
+    "right-unit",
+    "axiom"
+   ],
+   "lean": "conGen on FreeMonoid: least congruence, associativity and units built in",
+   "needed_for_a_bridge": [
+    "bracketed words modulo assoc and units are the free monoid",
+    "Mathlib's ConGen.Rel has refl, symm, trans, mul and of, matching the remaining constructors"
+   ],
+   "formal_bridge": "NOT_ESTABLISHED"
+  }
+ },
+ "S06": {
+  "outcome": "PASS",
+  "detail": {
+   "circuits": 40000,
+   "differences": 0
+  }
+ },
+ "S09": {
+  "outcome": "PASS",
+  "detail": {
+   "false_rules": [
+    [],
+    []
+   ],
+   "orders": {
+    "1": 2,
+    "2": 24,
+    "3": 40320,
+    "4": 10461394944000
+   },
+   "registered": {
+    "1": 2,
+    "2": 24,
+    "3": 40320,
+    "4": 10461394944000
+   }
+  }
+ },
+ "N08": {
+  "outcome": "PASS",
+  "detail": {
+   "S01_differences": 6,
+   "S06_differences_of_4000": 2719
+  }
+ },
+ "N09": {
+  "outcome": "PASS",
+  "detail": {
+   "flagged": [
+    "r2",
+    "r4",
+    "r7"
+   ],
+   "unsound_after_reversal": []
+  }
+ }
+}

@@ -1,0 +1,5 @@
+Checking N06Probe (/home/claude/run/agda-probe/N06Probe.agda).
+/home/claude/run/agda-probe/N06Probe.agda:31.13-17: error: [UnsolvedInteractionMetas]
+Unsolved interaction metas at the following locations:
+  /home/claude/run/agda-probe/N06Probe.agda:31.13-17
+N06 exit 42 10s

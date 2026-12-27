@@ -1,0 +1,44 @@
+/home/claude/run/scratch/Audit.lean:41:2: error: type mismatch, `for` has type
+  PUnit
+but is expected to have type
+  UInt32
+/home/claude/run/scratch/Audit.lean:64:82: error(lean.redundantMatchAlt): Redundant alternative: Any expression matching
+  x✝
+will match one of the preceding alternatives
+/home/claude/run/scratch/Audit.lean:63:18: error: Missing cases:
+(some _), none
+none, (some (ConstantInfo.recInfo (RecursorVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ _ true true)))
+none, (some (ConstantInfo.recInfo (RecursorVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ _ true false)))
+none, (some (ConstantInfo.recInfo (RecursorVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ _ false true)))
+none, (some (ConstantInfo.recInfo (RecursorVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ _ false false)))
+none, (some (ConstantInfo.ctorInfo (ConstructorVal.mk (ConstantVal.mk _ _ _) _ _ _ _ true)))
+none, (some (ConstantInfo.ctorInfo (ConstructorVal.mk (ConstantVal.mk _ _ _) _ _ _ _ false)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ true true true)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ true true false)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ true false true)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ true false false)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ false true true)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ false true false)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ false false true)))
+none, (some (ConstantInfo.inductInfo (InductiveVal.mk (ConstantVal.mk _ _ _) _ _ _ _ _ false false false)))
+none, (some (ConstantInfo.quotInfo (QuotVal.mk (ConstantVal.mk _ _ _) QuotKind.ind)))
+none, (some (ConstantInfo.quotInfo (QuotVal.mk (ConstantVal.mk _ _ _) QuotKind.lift)))
+none, (some (ConstantInfo.quotInfo (QuotVal.mk (ConstantVal.mk _ _ _) QuotKind.ctor)))
+none, (some (ConstantInfo.quotInfo (QuotVal.mk (ConstantVal.mk _ _ _) QuotKind.type)))
+none, (some (ConstantInfo.opaqueInfo (OpaqueVal.mk (ConstantVal.mk _ _ _) _ true _)))
+none, (some (ConstantInfo.opaqueInfo (OpaqueVal.mk (ConstantVal.mk _ _ _) _ false _)))
+none, (some (ConstantInfo.thmInfo (TheoremVal.mk (ConstantVal.mk _ _ _) _ _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ (ReducibilityHints.regular (UInt32.ofBitVec (BitVec.ofFin (Fin.mk _ _)))) DefinitionSafety.partial _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ (ReducibilityHints.regular (UInt32.ofBitVec (BitVec.ofFin (Fin.mk _ _)))) DefinitionSafety.safe _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ (ReducibilityHints.regular (UInt32.ofBitVec (BitVec.ofFin (Fin.mk _ _)))) DefinitionSafety.unsafe _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ ReducibilityHints.abbrev DefinitionSafety.partial _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ ReducibilityHints.abbrev DefinitionSafety.safe _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ ReducibilityHints.abbrev DefinitionSafety.unsafe _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ ReducibilityHints.opaque DefinitionSafety.partial _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ ReducibilityHints.opaque DefinitionSafety.safe _)))
+none, (some (ConstantInfo.defnInfo (DefinitionVal.mk (ConstantVal.mk _ _ _) _ ReducibilityHints.opaque DefinitionSafety.unsafe _)))
+none, (some (ConstantInfo.axiomInfo (AxiomVal.mk (ConstantVal.mk _ _ _) true)))
+none, (some (ConstantInfo.axiomInfo (AxiomVal.mk (ConstantVal.mk _ _ _) false)))
+none, none
+/home/claude/run/scratch/Audit.lean:65:11: error: unexpected token ','; expected command
+L05 exit 1

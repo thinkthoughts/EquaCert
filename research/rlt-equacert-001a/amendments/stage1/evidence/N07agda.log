@@ -1,0 +1,7 @@
+Checking N07Probe (/home/claude/run/agda-probe/N07Probe.agda).
+/home/claude/run/agda-probe/N07Probe.agda:31.13-23: error: [UnequalTerms]
+n Examples.Groups.Alt16-RevCir.Syntactics.SRel, x === x₁ !=<
+n M.TRel, x === x₁ of type Set Level.0ℓ
+when checking that the expression M.complete has type
+Same 4 w v → Derives 4 w v
+N07 exit 42 10s

@@ -1,0 +1,2 @@
+'QCert.lookAlike' depends on axioms: [QCert.propext]
+build exit 0

@@ -1,0 +1,9 @@
+   Checking Examples.Groups.Alt16-RevCir.Theory (/home/claude/run/n02agda/Agda/Examples/Groups/Alt16-RevCir/Theory.agda).
+/home/claude/run/n02agda/Agda/Examples/Groups/Alt16-RevCir/Theory.agda:115.46-50: error: [UnequalTerms]
+Agda.Builtin.Bool.Bool.false != Agda.Builtin.Bool.Bool.true of type
+Agda.Builtin.Bool.Bool
+when checking that the expression refl has type
+Examples.Groups.Alt16-RevCir.Semantics.same 4
+((CCX ↑) • CX • (CCX ↑)) CCX₃₂₀
+Relation.Binary.PropositionalEquality.≡ Agda.Builtin.Bool.Bool.true
+n02 exit 42 8s

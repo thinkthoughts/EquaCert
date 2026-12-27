@@ -1,0 +1,9 @@
+/home/claude/run/scratch/Audit.lean:70:9: error: Application type mismatch: The argument
+  code
+has type
+  Nat
+but is expected to have type
+  UInt32
+in the application
+  pure code
+exit 1

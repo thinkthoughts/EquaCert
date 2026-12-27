@@ -1,0 +1,16 @@
+✔ [1351/1378] Built QCert.Alt16RevCir.Theory (2.3s)
+✔ [1352/1378] Built QCert.Alt16RevCir.BySymmetric (3.1s)
+✔ [1353/1378] Built QCert.Alt16RevCir.Width2.Derivations (3.4s)
+✔ [1354/1378] Built QCert.Alt16RevCir.Width1 (1.9s)
+✔ [1355/1378] Built QCert.Alt16RevCir.Width2 (3.6s)
+✔ [1356/1378] Built QCert.Alt16RevCir.Width3.Derivations (12s)
+✔ [1357/1378] Built QCert.Alt16RevCir.Width3 (2.0s)
+✔ [1358/1378] Built QCert.Alt16RevCir.ThreeWire (1.4s)
+✖ [1359/1378] Building QCert.Alt16RevCir.FourWire (2.0s)
+trace: .> LEAN_PATH=/home/claude/run/subject/Lean/.lake/packages/Cli/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/batteries/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/Qq/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/aesop/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/plausible/.lake/build/lib/lean:/home/claude/run/subject/Lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/claude/run/n14lean/.lake/build/lib/lean /home/claude/tc/lean/bin/lean /home/claude/run/n14lean/QCert/Alt16RevCir/FourWire.lean -o /home/claude/run/n14lean/.lake/build/lib/lean/QCert/Alt16RevCir/FourWire.olean -i /home/claude/run/n14lean/.lake/build/lib/lean/QCert/Alt16RevCir/FourWire.ilean -c /home/claude/run/n14lean/.lake/build/ir/QCert/Alt16RevCir/FourWire.c --setup /home/claude/run/n14lean/.lake/build/ir/QCert/Alt16RevCir/FourWire.setup.json --json
+error: QCert/Alt16RevCir/FourWire.lean:114:58: Unknown constant `QCert.Alt16RevCir.TRel.r7`
+error: Lean exited with code 1
+Some required targets logged failures:
+- QCert.Alt16RevCir.FourWire
+error: build failed
+exit 1

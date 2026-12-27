@@ -1,0 +1,62 @@
+{
+ "modules": {
+  "project": 89,
+  "stdlib": 190,
+  "Agda builtin": 10
+ },
+ "options": {
+  "project": {
+   "--cubical-compatible": 89,
+   "--safe": 89
+  },
+  "stdlib": {
+   "--cubical-compatible": 190,
+   "--safe": 190,
+   "--warning=noUserWarning": 3
+  },
+  "Agda builtin": {
+   "--cubical-compatible": 10,
+   "--safe": 10,
+   "--no-sized-types": 10,
+   "--no-guardedness": 10,
+   "--level-universe": 10,
+   "--no-universe-polymorphism": 4
+  }
+ },
+ "without_safe_pragma": [],
+ "postulate": [
+  [
+   "Agda builtin",
+   "Agda.Builtin.Char"
+  ],
+  [
+   "Agda builtin",
+   "Agda.Builtin.String"
+  ]
+ ],
+ "primitive": [
+  [
+   "Agda builtin",
+   "Agda.Builtin.Strict"
+  ],
+  [
+   "Agda builtin",
+   "Agda.Builtin.Char"
+  ],
+  [
+   "Agda builtin",
+   "Agda.Builtin.String"
+  ]
+ ],
+ "pragmas": {
+  "stdlib": {
+   "INLINE": 14,
+   "WARNING_ON_USAGE": 228,
+   "DISPLAY": 1
+  },
+  "Agda builtin": {
+   "BUILTIN": 18,
+   "COMPILE": 15
+  }
+ }
+}

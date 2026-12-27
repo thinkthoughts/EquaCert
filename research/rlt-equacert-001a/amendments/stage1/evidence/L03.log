@@ -1,0 +1,36 @@
+@RLT.complete₄ : ∀ {w v : QCert.Circuit QCert.Alt16RevCir.Gate 4},
+  (∀ (x : QCert.Alt16RevCir.Bits 4), QCert.Alt16RevCir.sem w x = QCert.Alt16RevCir.sem v x) →
+    (conGen (QCert.Lift (QCert.Alt16RevCir.CircuitProp.PropRel QCert.Alt16RevCir.TRel) 4)) w v
+@RLT.sound : ∀ {n : ℕ} {w v : QCert.Circuit QCert.Alt16RevCir.Gate n},
+  (conGen (QCert.Lift (QCert.Alt16RevCir.CircuitProp.PropRel QCert.Alt16RevCir.TRel) n)) w v →
+    ∀ (x : QCert.Alt16RevCir.Bits n), QCert.Alt16RevCir.sem w x = QCert.Alt16RevCir.sem v x
+inductive QCert.Alt16RevCir.TRel : QCert.CRel QCert.Alt16RevCir.Gate
+number of parameters: 0
+constructors:
+QCert.Alt16RevCir.TRel.r1 : QCert.Alt16RevCir.TRel 1 (QCert.Alt16RevCir.X * QCert.Alt16RevCir.X) 1
+QCert.Alt16RevCir.TRel.r2 : QCert.Alt16RevCir.TRel 2
+  (QCert.Alt16RevCir.CX * QCert.Circuit.shift QCert.Alt16RevCir.X * QCert.Alt16RevCir.CX *
+    QCert.Circuit.shift QCert.Alt16RevCir.X)
+  QCert.Alt16RevCir.X
+QCert.Alt16RevCir.TRel.r3 : QCert.Alt16RevCir.TRel 2
+  (QCert.Alt16RevCir.CX * QCert.Alt16RevCir.CXd * QCert.Alt16RevCir.CX) QCert.Alt16RevCir.Ex
+QCert.Alt16RevCir.TRel.r4 : QCert.Alt16RevCir.TRel 3
+  (QCert.Alt16RevCir.CCX * QCert.Circuit.shift (QCert.Circuit.shift QCert.Alt16RevCir.X) * QCert.Alt16RevCir.CCX *
+    QCert.Circuit.shift (QCert.Circuit.shift QCert.Alt16RevCir.X))
+  QCert.Alt16RevCir.CX
+QCert.Alt16RevCir.TRel.r5 : QCert.Alt16RevCir.TRel 3
+  (QCert.Circuit.shift QCert.Alt16RevCir.Ex * QCert.Alt16RevCir.CCX * QCert.Circuit.shift QCert.Alt16RevCir.Ex)
+  QCert.Alt16RevCir.CCX
+QCert.Alt16RevCir.TRel.r6 : QCert.Alt16RevCir.TRel 3
+  (QCert.Alt16RevCir.CXd * QCert.Alt16RevCir.CCX * QCert.Alt16RevCir.CXd)
+  (QCert.Alt16RevCir.CCXd * QCert.Alt16RevCir.CCX * QCert.Alt16RevCir.CCXd)
+QCert.Alt16RevCir.TRel.r7 : QCert.Alt16RevCir.TRel 4
+  (QCert.Circuit.shift QCert.Alt16RevCir.CCX * QCert.Alt16RevCir.CX * QCert.Circuit.shift QCert.Alt16RevCir.CCX)
+  (QCert.Alt16RevCir.CCX₃₂₀ * QCert.Alt16RevCir.CX)
+'QCert.Alt16RevCir.MainTheorem.soundR' depends on axioms: [propext, Quot.sound]
+'QCert.Alt16RevCir.MainTheorem.completeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCert.Alt16RevCir.MainTheorem.presentationR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCert.Alt16RevCir.MainTheorem.complete₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCert.Alt16RevCir.MainTheorem.complete₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCert.Alt16RevCir.MainTheorem.complete₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+L03 exit 0

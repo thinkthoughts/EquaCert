@@ -1,0 +1,4 @@
+/home/claude/run/scratch/N01_Theory.lean:85:39: error: Tactic `decide` proved that the proposition
+  same 4 (shift CCX * CX * shift CCX) CCX₃₂₀ = true
+is false
+exit 1

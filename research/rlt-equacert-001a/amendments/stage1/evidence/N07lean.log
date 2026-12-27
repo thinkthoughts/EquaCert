@@ -1,0 +1,7 @@
+/home/claude/run/scratch/N07_WrongTheorem.lean:5:2: error: Type mismatch
+  MainTheorem.complete
+has type
+  sem ?m.18 ≐ sem ?m.19 → Derivable (MainTheorem.CRel 4) ?m.18 ?m.19
+but is expected to have type
+  (∀ (x : Bits 4), sem w x = sem v x) → (conGen (Lift (PropRel TRel) 4)) w v
+N07 exit 1

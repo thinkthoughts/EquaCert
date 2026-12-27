@@ -1,0 +1,23 @@
+   Checking Examples.Groups.Alt16-RevCir.Theory (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/Theory.agda).
+   Checking Examples.Groups.Alt16-RevCir.Width2.Derivations (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/Width2/Derivations.agda).
+   Checking Examples.Groups.Alt16-RevCir.BySymmetric (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/BySymmetric.agda).
+  Checking Examples.Groups.Alt16-RevCir.Width2 (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/Width2.agda).
+  Checking Examples.Groups.Alt16-RevCir.Width1 (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/Width1.agda).
+   Checking Examples.Groups.Alt16-RevCir.Width3.Derivations (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/Width3/Derivations.agda).
+  Checking Examples.Groups.Alt16-RevCir.Width3 (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/Width3.agda).
+ Checking Examples.Groups.Alt16-RevCir.ThreeWire (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/ThreeWire.agda).
+       Checking Examples.Groups.Alt16-RevCir.FourWire (/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/FourWire.agda).
+/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/FourWire.agda:43.3-38: warning: -W[no]ModuleDoesntExport
+The module Examples.Groups.Alt16-RevCir.Theory doesn't export the
+following:
+  r7
+when scope checking the declaration
+  open import Examples.Groups.Alt16-RevCir.Theory using (_TRel,_===_;
+                                                         r7; module T)
+
+/home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/FourWire.agda:94.29-31: error: [NotInScope]
+Not in scope:
+  r7
+  at /home/claude/run/n14agda/Agda/Examples/Groups/Alt16-RevCir/FourWire.agda:94.29-31
+when scope checking r7
+n14 exit 42 16s
