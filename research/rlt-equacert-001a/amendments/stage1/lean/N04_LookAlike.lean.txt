@@ -1,0 +1,6 @@
+/-! N04: an axiom that ends in a trusted name and states something false. -/
+namespace QCert
+axiom propext : (1 : Nat) = 2
+theorem lookAlike : (2 : Nat) = 1 := propext.symm
+end QCert
+#print axioms QCert.lookAlike

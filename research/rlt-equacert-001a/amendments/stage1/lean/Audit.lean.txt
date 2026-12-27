@@ -37,7 +37,7 @@ unsafe def main (args : List String) : IO UInt32 := do
   let some m := args.head? | return 2
   let env ← importModules #[{ module := m.toName }] {}
   let bare ← importModules #[{ module := `Init }] {}
-  let mut code := 0
+  let mut code : UInt32 := 0
   for a in args.tail do
     let root := a.toName
     let mut seen : NameSet := {}
@@ -52,7 +52,7 @@ unsafe def main (args : List String) : IO UInt32 := do
       match env.find? n with
       | none => missing := missing + 1; IO.println s!"MISSING {n}"
       | some c =>
-        if c matches .axiomInfo _ then ax := ax.push n
+        if (c matches .axiomInfo _) then ax := ax.push n
         let (es, ns) := next c
         let mut st : NameSet × Nat × Nat := ({}, 0, 0)
         for e in es do st := exprConsts e st
@@ -61,7 +61,7 @@ unsafe def main (args : List String) : IO UInt32 := do
     IO.println s!"{root}: {seen.size} constants, {lits.1} number and {lits.2} string literals, {missing} missing"
     for x in ax.qsort (·.toString < ·.toString) do
       let same := match env.find? x, bare.find? x with
-        | some p, some q => p.type == q.type && p.levelParams == q.levelParams && q matches .axiomInfo _
+        | some p, some q => p.type == q.type && p.levelParams == q.levelParams && (q matches .axiomInfo _)
         | _, _ => false
       let std := [``propext, ``Classical.choice, ``Quot.sound].contains x
       IO.println s!"  axiom {x}: statement as in Init {same}, permitted {std && same}"

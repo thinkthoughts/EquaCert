@@ -1,0 +1,6 @@
+import QCert.Alt16RevCir.MainTheorem
+/-! N03: the main statement with an unfinished proof. -/
+open QCert QCert.Alt16RevCir QCert.Alt16RevCir.CircuitProp
+theorem RLT.unfinished {w v : QCert.Circuit Gate 4} :
+    (∀ x : Bits 4, sem w x = sem v x) → conGen (QCert.Lift (PropRel TRel) 4) w v := sorry
+#print axioms RLT.unfinished

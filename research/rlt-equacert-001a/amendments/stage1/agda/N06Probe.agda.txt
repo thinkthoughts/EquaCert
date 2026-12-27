@@ -1,0 +1,39 @@
+{-# OPTIONS --cubical-compatible --safe #-}
+-- A03: the scoped statements written out by us, closed by the upstream terms.
+module N06Probe where
+open import Data.Bool.Base using (Bool)
+open import Data.Nat.Base using (ℕ)
+open import Data.Vec.Base using (Vec)
+open import Relation.Binary.PropositionalEquality using (_≡_)
+import Presentation.Base as PB
+open import Presentation.Definitions using (_IsPresentationOf_)
+open import Word.Base using (Word)
+open import Examples.Groups.Alt16-RevCir.Syntactics using (Gate ; Ex-gate)
+import Circuit.Prop Gate Ex-gate as C
+import Examples.Groups.Alt16-RevCir.Semantics as Sem
+import Examples.Groups.Alt16-RevCir.Theory as Th
+open import Examples.Groups.Alternating.Semantics using (Alt-group)
+import Examples.Groups.Alt16-RevCir.MainTheorem as M
+
+-- Derivability from r1 to r7 with the swap laws and the structural laws, built here from
+-- Circuit.Prop and the rule set alone.
+module R = C.Lift-To-Prop Th._TRel,_===_
+
+Derives : (n : ℕ) → Word (C.Gen n) → Word (C.Gen n) → Set
+Derives n = PB._≈_ (R._VRel,_===_ n)
+
+Same : (n : ℕ) → Word (C.Gen n) → Word (C.Gen n) → Set
+Same n w v = (x : Vec Bool n) → Sem.⟦ w ⟧ x ≡ Sem.⟦ v ⟧ x
+
+sound : ∀ {n} {w v : Word (C.Gen n)} → Derives n w v → Same n w v
+sound = M.soundᴿ
+complete₄ : {w v : Word (C.Gen 4)} → Same 4 w v → Derives 4 w v
+complete₄ = {!!}
+complete₁ : {w v : Word (C.Gen 1)} → Same 1 w v → Derives 1 w v
+complete₁ = M.complete₁
+complete₂ : {w v : Word (C.Gen 2)} → Same 2 w v → Derives 2 w v
+complete₂ = M.complete₂
+complete₃ : {w v : Word (C.Gen 3)} → Same 3 w v → Derives 3 w v
+complete₃ = M.complete₃
+presents : R._VRel,_===_ 4 IsPresentationOf Alt-group 16
+presents = M.presentationᴿ
