@@ -1,0 +1,79 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.30.0",
+    "file_lean_githash": "d024af099ca4bf2c86f649261ebf59565dc8c622"
+  },
+  "input": {
+    "path": "rev.ndjson",
+    "sha256": "ab2d6f202d8f4f617ed1a98697a3fb9fd01306bdab1160b70ab66352908cc610",
+    "size_bytes": 47654904,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 8541,
+    "unsupported": 1779,
+    "rejected": 0,
+    "wall_ms": 29364
+  },
+  "unsupported_features": [
+    {
+      "feature": "resource limit exceeded: per-declaration clone-fuel budget",
+      "count": 4,
+      "decls_capped": false,
+      "decls": [
+        "_private.QCert.Alt16RevCir.Theory.0.QCert.Alt16RevCir.trel_sound._proof_1_8",
+        "_private.QCert.Alt16RevCir.Width3.0.QCert.Alt16RevCir.Width3.g_sem₃._proof_1_1",
+        "_private.QCert.Alt16RevCir.Bridge.0.QCert.Alt16RevCir.Ω_sem._proof_1_1",
+        "_private.QCert.Alt16RevCir.Semantics.0.QCert.Alt16RevCir.apart_all._proof_1_1"
+      ]
+    },
+    {
+      "feature": "dependency on an unsupported declaration",
+      "count": 1775,
+      "decls_capped": true,
+      "decls": [
+        "_private.QCert.Alt16RevCir.Theory.0.QCert.Alt16RevCir.trel_sound",
+        "QCert.Alt16RevCir.T_ax_sound",
+        "QCert.Alt16RevCir.BySymmetric.Step.f_well_defined",
+        "QCert.Alt16RevCir.BySymmetric.Step.rsStep",
+        "QCert.Alt16RevCir.BySymmetric.Step.complete",
+        "_private.QCert.Alt16RevCir.Width3.0.QCert.Alt16RevCir.Width3.g_sem₃",
+        "_private.QCert.Alt16RevCir.Width3.0.QCert.Alt16RevCir.Width3.g_sem_gen",
+        "QCert.Alt16RevCir.Width3.step₃",
+        "QCert.Alt16RevCir.Width3.complete₃",
+        "QCert.Alt16RevCir.FourWire.sem₃._proof_1",
+        "QCert.Alt16RevCir.FourWire.sem₃",
+        "QCert.Alt16RevCir.FourWire.bot",
+        "QCert.Alt16RevCir.FourWire.top",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.t2",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.b2",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_7",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_8",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_9",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_11",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_12",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.braid₃",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_14",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_16",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_17",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_18",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_20",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_21",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok._proof_1_22",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tab_ok",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.tabW",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.x3x3",
+        "_private.QCert.Alt16RevCir.Frames.0.QCert.Alt16RevCir.Frames.E_mul"
+      ]
+    }
+  ],
+  "rejected": []
+}

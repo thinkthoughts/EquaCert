@@ -1,0 +1,206 @@
+{
+ "study": "RLT-EQUACERT-001A",
+ "stage": 1,
+ "kind": "replay on another machine",
+ "verdict": "REPLAY_PASS",
+ "scope": "machine-checked controls; S08 and S10 need a person",
+ "handoff_commit": "0c84f073fe612ba12e230752a03f7c77c230d8c7",
+ "export": "SAME_BYTES",
+ "binaries": [
+  "693e601e28147e7f2c4a3652c77a67381c3a9c30242af2a238fd47a73ac8c3ef",
+  "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f"
+ ],
+ "nanoda": {
+  "total": 11111,
+  "kinds": {
+   "inductive": 327,
+   "ctor": 462,
+   "recursor": 329,
+   "def": 4011,
+   "thm": 5973,
+   "axiom": 3,
+   "quot": 4,
+   "opaque": 2
+  },
+  "verified": 11111
+ },
+ "oxilean": {
+  "totals": {
+   "verified": 10306,
+   "unsupported": 14,
+   "rejected": 0,
+   "wall_ms": 123451
+  },
+  "reasons": {
+   "resource": 1,
+   "dependency": 13
+  },
+  "roots": [
+   "_private.QCert.Alt16RevCir.Bridge.0.QCert.Alt16RevCir.Ω_sem._proof_1_1"
+  ],
+  "targets": {
+   "QCert.Alt16RevCir.MainTheorem.completeR": "unsupported",
+   "QCert.Alt16RevCir.MainTheorem.soundR": "verified"
+  },
+  "records": 10320,
+  "nanoda_only_kinds": {
+   "ctor": 462,
+   "recursor": 329
+  }
+ },
+ "notes": [],
+ "outcomes": {
+  "A01": {
+   "outcome": "PASS",
+   "detail": "accepted, 289 modules, --safe forced"
+  },
+  "A03": {
+   "outcome": "PASS",
+   "detail": "six statements restated and accepted"
+  },
+  "A05": {
+   "outcome": "PASS",
+   "detail": "--safe in every module; no weakening option in project code"
+  },
+  "A06": {
+   "outcome": "PASS",
+   "detail": "no postulate outside Agda's own Char and String modules"
+  },
+  "L01": {
+   "outcome": "PASS",
+   "detail": "build completed"
+  },
+  "L03": {
+   "outcome": "PASS",
+   "detail": "six statements restated and accepted"
+  },
+  "L04": {
+   "outcome": "PASS",
+   "detail": "subset of propext, Classical.choice, Quot.sound"
+  },
+  "L05": {
+   "outcome": "PASS",
+   "detail": "own traversal: same closures as the developer run, none missing"
+  },
+  "L06": {
+   "outcome": "PASS",
+   "detail": "axiom statements equal those of the pinned Init"
+  },
+  "L07": {
+   "outcome": "PASS",
+   "detail": "57 project modules accepted"
+  },
+  "L08": {
+   "outcome": "PASS",
+   "detail": "Nanoda verified every declaration of the export, both targets included"
+  },
+  "L08b": {
+   "outcome": "BLOCKED",
+   "detail": "10306 verified, 14 unsupported, 0 rejected; reasons {'resource': 1, 'dependency': 13}. Work budget reached; no missing feature reported"
+  },
+  "N01": {
+   "outcome": "PASS",
+   "detail": "false r7 refused by decide"
+  },
+  "N02": {
+   "outcome": "PASS",
+   "detail": "false r7 refused in Theory.agda"
+  },
+  "N03": {
+   "outcome": "PASS",
+   "detail": "sorryAx reported"
+  },
+  "N04": {
+   "outcome": "PASS",
+   "detail": "look-alike axiom refused by statement"
+  },
+  "N05": {
+   "outcome": "PASS",
+   "detail": "postulate refused"
+  },
+  "N06": {
+   "outcome": "PASS",
+   "detail": "hole refused"
+  },
+  "N07": {
+   "outcome": "PASS",
+   "detail": "wrong theorem refused in both systems"
+  },
+  "N08": {
+   "outcome": "PASS",
+   "detail": "planted gate error found"
+  },
+  "N09": {
+   "outcome": "PASS",
+   "detail": "reversal found at r2, r4, r7 only"
+  },
+  "N13": {
+   "outcome": "PASS",
+   "detail": "exit 251 for memory and 124 for time"
+  },
+  "N14": {
+   "outcome": "PASS",
+   "detail": "both proofs stop without r7; no evidence about independence"
+  },
+  "P01": {
+   "outcome": "PASS",
+   "detail": "commit, trees and fork main as pinned"
+  },
+  "P02": {
+   "outcome": "PASS",
+   "detail": "archive digest, manifest and paper.pdf as recorded"
+  },
+  "P03": {
+   "outcome": "PASS",
+   "detail": "all library revisions as pinned"
+  },
+  "P04": {
+   "outcome": "PASS",
+   "detail": "no compiled project, agda-stdlib or EucDomain file at the start"
+  },
+  "P05": {
+   "outcome": "PASS",
+   "detail": "subject and fork main unchanged"
+  },
+  "S01": {
+   "outcome": "PASS",
+   "detail": "25 gate placements equal"
+  },
+  "S02": {
+   "outcome": "PASS",
+   "detail": "14 rule sides identical"
+  },
+  "S03": {
+   "outcome": "PASS",
+   "detail": "5 swap laws identical"
+  },
+  "S04": {
+   "outcome": "PASS",
+   "detail": "structural instances equal, widths 1 to 4"
+  },
+  "S05": {
+   "outcome": "PASS",
+   "detail": "constructors correspond; formal bridge NOT_ESTABLISHED"
+  },
+  "S06": {
+   "outcome": "PASS",
+   "detail": "random circuits agree"
+  },
+  "S07": {
+   "outcome": "PASS",
+   "detail": "both probes accept the same six statements; widths and hypotheses are for the operator to read"
+  },
+  "S08": {
+   "outcome": "NOT_RUN",
+   "detail": "a named person fills in S08-CHECKLIST.md"
+  },
+  "S09": {
+   "outcome": "PASS",
+   "detail": "rules hold; group orders as registered"
+  },
+  "S10": {
+   "outcome": "NOT_RUN",
+   "detail": "answered in part C of S08-CHECKLIST.md"
+  }
+ }
+}

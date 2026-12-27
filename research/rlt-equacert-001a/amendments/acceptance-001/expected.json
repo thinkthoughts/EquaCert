@@ -1,0 +1,141 @@
+{
+ "study": "RLT-EQUACERT-001A",
+ "stage": 1,
+ "note": "Outcomes fixed before the acceptance run. Values come from the sealed developer run and from this handoff's reconciliation.",
+ "pins": {
+  "subject": "8636c25b2385105b7d54b54c5a6dae5416beee7f",
+  "tree": "fc6b06e680ff377f64c605c9c16eada7f4543d20",
+  "agda_tree": "0c5283c47534bf678d5036720737b9d9612cc105",
+  "lean_tree": "be8351d5fb217914382fb405b4295e026bd4fe29",
+  "paper_pdf": "7ae395e82b5fb04c972b09fa9388172564ac8451ac24b20262cefea69dec3d77",
+  "agda_binary": "d4be55933c4120006c67b110f1db6c46f86ba6ad444fa7048a0fe95ad8f1a3af",
+  "lean_binary": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "leanchecker_binary": "a5dee58809b83a540407e49c727771ba2ba13518e07573d1b6577ecdb8198735"
+ },
+ "agda": {
+  "modules": 289,
+  "postulate": [
+   [
+    "Agda builtin",
+    "Agda.Builtin.Char"
+   ],
+   [
+    "Agda builtin",
+    "Agda.Builtin.String"
+   ]
+  ]
+ },
+ "lean": {
+  "modules": 57,
+  "targets": [
+   "QCert.Alt16RevCir.MainTheorem.soundR",
+   "QCert.Alt16RevCir.MainTheorem.completeR",
+   "QCert.Alt16RevCir.MainTheorem.presentationR",
+   "QCert.Alt16RevCir.MainTheorem.complete₁",
+   "QCert.Alt16RevCir.MainTheorem.complete₂",
+   "QCert.Alt16RevCir.MainTheorem.complete₃"
+  ],
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "closure": {
+   "QCert.Alt16RevCir.MainTheorem.soundR": 1427,
+   "QCert.Alt16RevCir.MainTheorem.completeR": 10864,
+   "QCert.Alt16RevCir.MainTheorem.presentationR": 10958,
+   "QCert.Alt16RevCir.MainTheorem.complete₁": 3093,
+   "QCert.Alt16RevCir.MainTheorem.complete₂": 3584,
+   "QCert.Alt16RevCir.MainTheorem.complete₃": 4380
+  },
+  "axiom_lines": 17
+ },
+ "export": {
+  "sha256": "ab2d6f202d8f4f617ed1a98697a3fb9fd01306bdab1160b70ab66352908cc610",
+  "full": "fada4989ce9d9a314f090b34b0374cbcec287e03b2b5aba6c7751c56326b4b75",
+  "core": "70db138e202ac7e0a5d2cb978570b05f6562a829fbcfd45d7155cf625f3aa069",
+  "native_records": 10320,
+  "nanoda_declarations": 11111,
+  "targets": [
+   "QCert.Alt16RevCir.MainTheorem.completeR",
+   "QCert.Alt16RevCir.MainTheorem.soundR"
+  ],
+  "oxilean": {
+   "verified": 10306,
+   "unsupported": 14,
+   "rejected": 0,
+   "roots": [
+    "_private.QCert.Alt16RevCir.Bridge.0.QCert.Alt16RevCir.Ω_sem._proof_1_1"
+   ]
+  },
+  "extended_targets": [
+   "QCert.Alt16RevCir.MainTheorem.completeR",
+   "QCert.Alt16RevCir.MainTheorem.soundR",
+   "QCert.Alt16RevCir.MainTheorem.presentationR",
+   "QCert.Alt16RevCir.MainTheorem.complete₁",
+   "QCert.Alt16RevCir.MainTheorem.complete₂",
+   "QCert.Alt16RevCir.MainTheorem.complete₃",
+   "QCert.Alt16RevCir.MainTheorem.presentation₁",
+   "QCert.Alt16RevCir.MainTheorem.presentation₂",
+   "QCert.Alt16RevCir.MainTheorem.presentation₃"
+  ]
+ },
+ "binaries": {
+  "nanoda": {
+   "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c": "accepted under O2; Ubuntu 22.04",
+   "693e601e28147e7f2c4a3652c77a67381c3a9c30242af2a238fd47a73ac8c3ef": "developer; Ubuntu 24.04"
+  },
+  "oxilean": {
+   "47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575": "accepted under O1 and O2; Ubuntu 22.04",
+   "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f": "developer; Ubuntu 24.04",
+   "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443": "earlier VPS build, 2026-12-14"
+  }
+ },
+ "required": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "A01",
+  "A03",
+  "A05",
+  "A06",
+  "L01",
+  "L03",
+  "L04",
+  "L05",
+  "L06",
+  "L07",
+  "L08",
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05",
+  "S06",
+  "S07",
+  "S09",
+  "N01",
+  "N02",
+  "N03",
+  "N04",
+  "N05",
+  "N06",
+  "N07",
+  "N08",
+  "N09",
+  "N13",
+  "N14"
+ ],
+ "attempted": [
+  "L08b"
+ ],
+ "human": [
+  "S08",
+  "S10"
+ ],
+ "supplementary_unapproved": [
+  "X01"
+ ]
+}

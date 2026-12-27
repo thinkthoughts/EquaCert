@@ -1,0 +1,12 @@
+{"date": "2026-12-27", "purpose": "why the same source gives different executables",
+ "common": {"rust": "1.97.0 (2d8144b78)", "oxilean_source": "906967a92fe89636fbf6c03b4baba748c0d30345", "oxilean_harness": "fb610ffe3c2b3228f0ce064af50f89efe50ba484", "nanoda_source": "7aa17cf6d5aca6a298db935f5a317076db2d1e25", "rlt_rv": "5b8a95e3541be478cee18e3a52305681daa41641"},
+ "builds": [
+  {"tool": "oxilean", "c_runtime": "Ubuntu 24.04, GCC 13.3.0-6ubuntu2~24.04.2", "path": "a, twice", "remap": true, "sha256": "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f"},
+  {"tool": "oxilean", "c_runtime": "Ubuntu 24.04, GCC 13.3.0-6ubuntu2~24.04.2", "path": "deeper/path/b", "remap": true, "sha256": "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f"},
+  {"tool": "oxilean", "c_runtime": "Ubuntu 24.04, GCC 13.3.0-6ubuntu2~24.04.2", "path": "a", "remap": false, "sha256": "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f"},
+  {"tool": "oxilean", "c_runtime": "Ubuntu 22.04 updates: libc6-dev 2.35-0ubuntu3.20, libgcc-11-dev 11.4.0-1ubuntu1~22.04.5", "path": "a", "remap": "with and without", "sha256": "47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575"},
+  {"tool": "oxilean", "c_runtime": "Ubuntu 22.04 as released: libc6-dev 2.35-0ubuntu3, libgcc-11-dev 11.2.0-19ubuntu1", "path": "a", "remap": "with and without", "sha256": "9d8f82393ad11a96ffd710d13ca39ad2b74f22242ae4cf6d1d68c05ad0d09a65"},
+  {"tool": "nanoda", "c_runtime": "Ubuntu 22.04 updates, as above", "sha256": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c"},
+  {"tool": "nanoda", "c_runtime": "Ubuntu 24.04", "sha256": "693e601e28147e7f2c4a3652c77a67381c3a9c30242af2a238fd47a73ac8c3ef"}],
+ "method": "22.04 packages from archive.ubuntu.com were unpacked into a folder and given to the linker with --sysroot and -B; the compiler driver stayed GCC 13.3.0",
+ "discarded": "a first rebuild used Rust 1.100.1 by mistake and is not comparable"}

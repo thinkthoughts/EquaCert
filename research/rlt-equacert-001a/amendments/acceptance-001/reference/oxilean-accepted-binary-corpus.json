@@ -1,0 +1,57 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.30.0",
+    "file_lean_githash": "d024af099ca4bf2c86f649261ebf59565dc8c622"
+  },
+  "input": {
+    "path": "rev.ndjson",
+    "sha256": "ab2d6f202d8f4f617ed1a98697a3fb9fd01306bdab1160b70ab66352908cc610",
+    "size_bytes": 47654904,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 10306,
+    "unsupported": 14,
+    "rejected": 0,
+    "wall_ms": 130269
+  },
+  "unsupported_features": [
+    {
+      "feature": "resource limit exceeded: per-declaration clone-fuel budget",
+      "count": 1,
+      "decls_capped": false,
+      "decls": [
+        "_private.QCert.Alt16RevCir.Bridge.0.QCert.Alt16RevCir.Ω_sem._proof_1_1"
+      ]
+    },
+    {
+      "feature": "dependency on an unsupported declaration",
+      "count": 13,
+      "decls_capped": false,
+      "decls": [
+        "_private.QCert.Alt16RevCir.Bridge.0.QCert.Alt16RevCir.Ω_sem",
+        "QCert.Alt16RevCir.g_sem_gen",
+        "QCert.Alt16RevCir.g_sem",
+        "QCert.Alt16RevCir.Equivalence.to_f",
+        "QCert.Alt16RevCir.Equivalence.lemma_g_fT",
+        "_private.QCert.Alt16RevCir.Equivalence.0.QCert.Alt16RevCir.Equivalence.s_to_t_rule",
+        "QCert.Alt16RevCir.Equivalence.s_to_t_ax",
+        "QCert.Alt16RevCir.Equivalence.s_to_t",
+        "QCert.Alt16RevCir.Iso.f_left_inv_gen",
+        "QCert.Alt16RevCir.Iso.rsStep",
+        "QCert.Alt16RevCir.complete",
+        "QCert.Alt16RevCir.Equivalence.completeT",
+        "QCert.Alt16RevCir.MainTheorem.completeR"
+      ]
+    }
+  ],
+  "rejected": []
+}
