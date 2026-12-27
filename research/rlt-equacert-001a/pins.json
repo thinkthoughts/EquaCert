@@ -1,0 +1,47 @@
+{
+ "study": "RLT-EQUACERT-001A",
+ "registered": "2026-12-27",
+ "subject": {
+  "repository": "https://github.com/thinkthoughts/EquaCert",
+  "commit": "8636c25b2385105b7d54b54c5a6dae5416beee7f",
+  "tree": "fc6b06e680ff377f64c605c9c16eada7f4543d20",
+  "objects": {
+   "Agda": "0c5283c47534bf678d5036720737b9d9612cc105",
+   "Lean": "be8351d5fb217914382fb405b4295e026bd4fe29",
+   "check": "b31de70dc8410a91b586ec66525d7324cd0567ad",
+   "CLAUDE.md": "a5a289bec66349fa52bf87ed40b126dd28ea98e3",
+   "docs": "8a3ceecbe0dcd17e0d5f8353e57863d69750502f"
+  }
+ },
+ "upstream_observed": {
+  "repository": "https://github.com/qc-outreach/EquaCert",
+  "main": "4f42cf6d381871942bc8a6a5abfbe91347d7200b",
+  "observed": "2026-12-27",
+  "role": "context only"
+ },
+ "archive": {
+  "doi": "10.5281/zenodo.24562505",
+  "version": "1.0.0",
+  "file": "equacert-proofs.zip",
+  "bytes": 21242990,
+  "sha256": "d2f44db55c15ed4c9ab7d696587c8753f8b300c3351cbabeaaa6fc9742abd7cd",
+  "md5": "31f35af7185cde3b3bf83dd923bdd133"
+ },
+ "rlt_record": {
+  "repository": "https://github.com/thinkthoughts/sister",
+  "commit": "a06c1eb0f627624dac3019f6dbc38ebcec55f3dd",
+  "path": "docs/research/arxiv-2612.27300.md",
+  "sha256": "0b9be1a69aaa6e7534c8dda72fd79e8eed4de47473a2bf7230dddd495fd32713"
+ },
+ "toolchain": {
+  "agda": {"version": "2.8.0", "commit": "3d04bacca842729f9c0869b9287256321b5f450f", "binary_sha256": null},
+  "agda_stdlib": {"version": "2.4", "commit": "2a5a0dec0a3cb5c87468ce101388a513d39dbf10"},
+  "eucdomain": {"commit": "948db98b7786196defa0e8c3851ce9ba2115684d"},
+  "lean": {"version": "4.30.0", "commit": "d024af099ca4bf2c86f649261ebf59565dc8c622", "binary_sha256": null},
+  "mathlib": {"commit": "c5ea00351c28e24afc9f0f84379aa41082b1188f"},
+  "lean4export": {"commit": null},
+  "nanoda": {"commit": null},
+  "oxilean": {"commit": null}
+ },
+ "null_means": "must be registered by amendment before the first control that uses it"
+}

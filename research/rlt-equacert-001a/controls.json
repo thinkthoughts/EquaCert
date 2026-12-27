@@ -1,0 +1,494 @@
+{
+ "study": "RLT-EQUACERT-001A",
+ "registered": "2026-12-27",
+ "seed": 20261227,
+ "count": 54,
+ "controls": [
+  {
+   "id": "P01",
+   "stage": "1",
+   "title": "Subject identity",
+   "method": "git rev-parse of commit, tree and the five objects in pins.json, in a fresh clone",
+   "expected": "all equal",
+   "fail": "any difference; stop the study",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "P02",
+   "stage": "1",
+   "title": "Archive identity",
+   "method": "SHA-256 of equacert-proofs.zip and its internal manifest",
+   "expected": "equal to pins.json; manifest holds",
+   "fail": "any difference",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "P03",
+   "stage": "1",
+   "title": "Dependency identity",
+   "method": "resolved commits of EucDomain, agda-stdlib, Mathlib and every lake-manifest package",
+   "expected": "equal to pins.json and Lean/lake-manifest.json",
+   "fail": "any difference; stop",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "P04",
+   "stage": "1",
+   "title": "Clean start",
+   "method": "list .agdai, .olean, .ilean and _build files for project code before building; Mathlib cache is allowed and recorded as trusted input",
+   "expected": "none for project code, agda-stdlib or EucDomain",
+   "fail": "any present; result of the lane is BLOCKED",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "P05",
+   "stage": "1,2",
+   "title": "Upstream unchanged",
+   "method": "git status and object ids after every stage; main compared with 8636c25",
+   "expected": "no upstream file changed; main unchanged",
+   "fail": "any change",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "A01",
+   "stage": "1",
+   "title": "Agda replay, reversible",
+   "method": "Agda 2.8.0 on Alt16-RevCir/MainTheorem.agda with --safe on the command line, clean start",
+   "expected": "exit 0, no unsolved metas",
+   "fail": "a reported type or safety error",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "A02",
+   "stage": "2",
+   "title": "Agda replay, qudit",
+   "method": "as A01 on Clifford+MinusOne/Qupit/MainTheorem.agda",
+   "expected": "exit 0, no unsolved metas",
+   "fail": "a reported type or safety error",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "A03",
+   "stage": "1",
+   "title": "Agda statement probe, reversible",
+   "method": "our own module restates soundᴿ, completeᴿ, presentationᴿ, complete₁ to complete₃ with full types and assigns the upstream terms",
+   "expected": "checks with --safe",
+   "fail": "type mismatch",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "A04",
+   "stage": "2",
+   "title": "Agda statement probe, qudit",
+   "method": "our own module restates presentation, complete, sound with all parameters explicit",
+   "expected": "checks with --safe",
+   "fail": "type mismatch",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "A05",
+   "stage": "1,2",
+   "title": "Agda option census",
+   "method": "options in force for every file in the compiler's dependency list, dependencies included",
+   "expected": "--safe everywhere in project code; other options listed",
+   "fail": "project file without --safe, or an option that weakens checking and is not disclosed",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "A06",
+   "stage": "1,2",
+   "title": "Agda assumption census",
+   "method": "list postulates and primitives reached, agda-stdlib, Agda.Builtin and EucDomain included",
+   "expected": "none in project code or EucDomain; built-in ones listed",
+   "fail": "a postulate in project code or EucDomain",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L01",
+   "stage": "1",
+   "title": "Lean build, reversible",
+   "method": "lake build QCert.Alt16RevCir.MainTheorem from a clean project build",
+   "expected": "success",
+   "fail": "a reported elaboration or kernel error",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L02",
+   "stage": "2",
+   "title": "Lean build, qudit",
+   "method": "lake build QCert.QuditClifford.Theorem from a clean project build",
+   "expected": "success",
+   "fail": "a reported elaboration or kernel error",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L03",
+   "stage": "1,2",
+   "title": "Lean statement probe",
+   "method": "our own file restates every scoped theorem with full types and closes each with the upstream term; pretty-printed with pp.all",
+   "expected": "checks",
+   "fail": "type mismatch",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L04",
+   "stage": "1,2",
+   "title": "Lean axiom report",
+   "method": "#print axioms on every scoped theorem",
+   "expected": "subset of propext, Classical.choice, Quot.sound",
+   "fail": "any other axiom",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L05",
+   "stage": "1,2",
+   "title": "Own axiom traversal",
+   "method": "walk every constant reachable from each theorem, constants behind literals included, and collect axioms; compare with L04",
+   "expected": "same set as L04",
+   "fail": "an axiom missing from L04, or a disallowed one",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L06",
+   "stage": "1,2",
+   "title": "Axiom identity by statement",
+   "method": "compare the type of each axiom found with the type in the pinned Lean distribution",
+   "expected": "equal",
+   "fail": "same name with another statement",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L07",
+   "stage": "1,2",
+   "title": "Lean checker replay",
+   "method": "leanchecker on the scoped modules, one module per process",
+   "expected": "accepted",
+   "fail": "rejected",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L08",
+   "stage": "1",
+   "title": "Second kernel, reversible",
+   "method": "export the closure of completeR and soundR with lean4export; check with Nanoda",
+   "expected": "accepted; UNSUPPORTED if a kernel extension is missing",
+   "fail": "rejected, after excluding resource limits",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "L09",
+   "stage": "2",
+   "title": "Second kernel, qudit",
+   "method": "as L08 for theorem_4_10",
+   "expected": "accepted; UNSUPPORTED or BLOCKED are possible",
+   "fail": "rejected, after excluding resource limits",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S01",
+   "stage": "1",
+   "title": "Gate meanings",
+   "method": "evaluate each gate at each offset on all states, widths 1 to 4, from both transcriptions",
+   "expected": "equal tables",
+   "fail": "any entry differs",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S02",
+   "stage": "1",
+   "title": "Seven rules as words",
+   "method": "expand abbreviations, forget brackets and units, compare the two transcriptions as lists of (gate, offset)",
+   "expected": "14 of 14 sides identical",
+   "fail": "any side differs",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S03",
+   "stage": "1",
+   "title": "Swap laws as words",
+   "method": "as S02 for involution and naturality of X, CX, Ex and CCX, at each width up to 4 where the law applies",
+   "expected": "identical",
+   "fail": "any side differs",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S04",
+   "stage": "1",
+   "title": "Structural laws",
+   "method": "compare shift, comm1 to comm3 and scalar constructors; enumerate instances at widths 1 to 4",
+   "expected": "same instance sets",
+   "fail": "an instance on one side only",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S05",
+   "stage": "1",
+   "title": "Derivability relations",
+   "method": "inspect both definitions of the generated congruence and list the lemmas a formal bridge needs",
+   "expected": "list produced; bridge stays NOT_ESTABLISHED",
+   "fail": "a rule of one system with no counterpart in the other",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S06",
+   "stage": "1",
+   "title": "Circuit meanings",
+   "method": "evaluate 10,000 seeded random circuits per width 1 to 4 (seed 20261227, length up to 60) in both transcriptions",
+   "expected": "equal functions",
+   "fail": "any circuit differs",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S07",
+   "stage": "1",
+   "title": "Theorem quantifiers",
+   "method": "compare widths, hypotheses, direction and target groups from the A03 and L03 output",
+   "expected": "as in CORRESPONDENCE.md, opposite group included",
+   "fail": "an undisclosed difference",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S08",
+   "stage": "1",
+   "title": "Paper correspondence",
+   "method": "a named reader compares Figure 7 and Theorem 6.1 with the rules and theorems",
+   "expected": "seven equations and widths 1 to 4 match; swap treated as structural",
+   "fail": "mismatch; if no human reader, NOT_RUN",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S09",
+   "stage": "1",
+   "title": "Rules hold and orders match",
+   "method": "check rules and swap laws on all states; compute the order of the group generated at widths 1 to 4",
+   "expected": "rules hold; orders 2, 24, 40320, 10461394944000",
+   "fail": "a rule fails or an order differs",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "S10",
+   "stage": "1",
+   "title": "Role of the swap",
+   "method": "record from the sources whether Ex is a generator and which laws are assumed for it",
+   "expected": "generator, with involution and naturality assumed",
+   "fail": "otherwise",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q01",
+   "stage": "2",
+   "title": "Gate alphabets",
+   "method": "compare arities and names",
+   "expected": "scalar, H, S, CZ in both",
+   "fail": "otherwise",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q02",
+   "stage": "2",
+   "title": "Sixteen rules as words",
+   "method": "expand abbreviations for p = 3, 5, 7 and every primitive root; compare words",
+   "expected": "C0, C1, C5, C6, C8 identical; the other eleven differ",
+   "fail": "another partition; report as a deviation",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q03",
+   "stage": "2",
+   "title": "Differences explained",
+   "method": "normalise with scalar centrality, commutation of disjoint gates and the Legendre identity only; compare again",
+   "expected": "all sixteen equal",
+   "fail": "a rule still differs",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q04",
+   "stage": "2",
+   "title": "Legendre symbol",
+   "method": "compare a^((p-1)/2) with the Legendre symbol for all odd primes below 200 and all a ≠ 0",
+   "expected": "equal",
+   "fail": "any difference",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q05",
+   "stage": "2",
+   "title": "Rules hold as matrices",
+   "method": "exact arithmetic over ℚ(ζ_p) with the Lean gate definitions: p = 3 and 5 at each rule's own width, p = 7 at widths 1 and 2, every primitive root",
+   "expected": "both transcriptions hold",
+   "fail": "a rule fails",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q06",
+   "stage": "2",
+   "title": "Model beside matrices",
+   "method": "evaluate phase, Pauli and symplectic parts by the Agda formulas; for 2,000 seeded pairs per p in {3, 5}, widths 1 and 2, half made equal by rewriting, compare equality in the model with equality of matrices",
+   "expected": "the two notions agree on every pair",
+   "fail": "a pair on which they disagree",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q07",
+   "stage": "2",
+   "title": "Agda target group",
+   "method": "trace Clifford± to its carrier and equality; search the compiled dependency list for a theorem identifying it with Qupit-Clifford.Semantics.Clifford-group",
+   "expected": "equality of gate parts is derivability in Paper-V0; no such theorem",
+   "fail": "such a theorem exists; correct F0-3",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q08",
+   "stage": "2",
+   "title": "Cross-system conclusion",
+   "method": "apply the ceiling in REGISTRATION.md",
+   "expected": "semantic targets differ; equivalence NOT_ESTABLISHED",
+   "fail": "any stronger wording in the report",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q09",
+   "stage": "2",
+   "title": "Hypotheses",
+   "method": "compare primality, oddness and generator assumptions",
+   "expected": "equivalent",
+   "fail": "one side assumes more",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "Q10",
+   "stage": "2",
+   "title": "Strength of conclusion",
+   "method": "compare onto-a-group with generated-subgroup",
+   "expected": "different, as recorded",
+   "fail": "otherwise",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N01",
+   "stage": "1",
+   "title": "False rule, Lean",
+   "method": "scratch copy: right side of r7 loses its final CX",
+   "expected": "build fails in Theory.lean",
+   "fail": "build succeeds",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N02",
+   "stage": "1",
+   "title": "False rule, Agda",
+   "method": "scratch copy: same change in Theory.agda",
+   "expected": "check fails in Theory.agda",
+   "fail": "check succeeds",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N03",
+   "stage": "1",
+   "title": "Unfinished proof, Lean",
+   "method": "scratch copy: completeR proved by sorry",
+   "expected": "build succeeds with a warning; L04 and L05 report sorryAx",
+   "fail": "either audit misses it",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N04",
+   "stage": "1",
+   "title": "Look-alike axiom, Lean",
+   "method": "scratch module declares QCert.propext with a false statement and uses it",
+   "expected": "L05 lists it by full name; L06 refuses it",
+   "fail": "it is accepted as standard",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N05",
+   "stage": "1",
+   "title": "Postulate, Agda",
+   "method": "scratch copy: completeᴿ postulated",
+   "expected": "rejected by --safe",
+   "fail": "accepted",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N06",
+   "stage": "1",
+   "title": "Open hole, Agda",
+   "method": "scratch copy: completeᴿ replaced by a hole",
+   "expected": "not accepted",
+   "fail": "accepted",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N07",
+   "stage": "1",
+   "title": "Wrong theorem",
+   "method": "use the unmarked complete where the seven-rule theorem is required, in both probes",
+   "expected": "type mismatch in both",
+   "fail": "either accepted",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N08",
+   "stage": "1",
+   "title": "Control and target exchanged",
+   "method": "CX reversed in one transcription",
+   "expected": "S01 and S06 report a difference",
+   "fail": "unnoticed",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N09",
+   "stage": "1",
+   "title": "Reversed words",
+   "method": "reverse every word of one transcription",
+   "expected": "S02 flags exactly r2, r4 and r7; rule soundness in S09 still holds",
+   "fail": "another set flagged, or soundness fails",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N10",
+   "stage": "2",
+   "title": "Scalar read as ω",
+   "method": "replace −ω by ω in the matrix semantics",
+   "expected": "all sixteen rules still hold; ν^p and the empty circuit become equal matrices",
+   "fail": "a rule fails, or the two stay distinct",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N11",
+   "stage": "2",
+   "title": "Altered C4",
+   "method": "drop the power of Z from C4",
+   "expected": "Q05 reports C4 false for every p and g tested",
+   "fail": "unnoticed",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N12",
+   "stage": "2",
+   "title": "Altered C10",
+   "method": "replace S on the top wire by S on the bottom wire on the left side",
+   "expected": "Q05 reports C10 false",
+   "fail": "unnoticed",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N13",
+   "stage": "1",
+   "title": "Interrupted run",
+   "method": "stop a build by a time limit, and once by a memory limit",
+   "expected": "recorded BLOCKED",
+   "fail": "recorded PASS or FAIL",
+   "status": "NOT_RUN"
+  },
+  {
+   "id": "N14",
+   "stage": "1",
+   "title": "Rule r7 removed",
+   "method": "scratch copies without r7, Lean and Agda",
+   "expected": "proofs stop checking; recorded as no evidence about independence of r7",
+   "fail": "check succeeds, or the report claims independence",
+   "status": "NOT_RUN"
+  }
+ ]
+}
